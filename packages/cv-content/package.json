@@ -14,7 +14,7 @@
   "author": "Tobias Stadler",
   "license": "MIT",
   "devDependencies": {
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "html-minifier-terser": "7.2.0",
     "minimist": "1.2.8",
     "puppeteer": "24.15.0",
